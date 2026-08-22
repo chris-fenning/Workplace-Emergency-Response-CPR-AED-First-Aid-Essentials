@@ -2,7 +2,7 @@ Workplace Emergency Response: CPR, AED & First Aid Essentials
 
 A scenario-based e-learning course that prepares non-clinical staff to recognize a cardiac, breathing, or choking emergency and act in the first minutes, before professional responders arrive. Built in Articulate Rise 360.
 
-Live course: [add your GitHub Pages URL] Backup link: [add your Review 360 URL]
+Live course: https://chris-fenning.github.io/Workplace-Emergency-Response-CPR-AED-First-Aid-Essentials/
 
 Important: This course builds knowledge and confidence. It does not certify anyone. Hands-on skills testing with a certified instructor is required for AHA or Red Cross certification. In a real emergency, call 911 or your local emergency number immediately. Clinical content reflects the AHA 2025 Guidelines for CPR and ECC and should be validated against current AHA or ARC materials before operational use.
 
